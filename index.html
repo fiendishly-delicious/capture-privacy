@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Capture</title>
+<meta name="description" content="Privacy Policy for the Capture app. Capture is a privacy-first, on-device app: your call records, contacts, and location stay on your device.">
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem 4rem;
+    color: #1a1a1a;
+    background: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6e6e6; background: #141414; }
+    th { background: #1f1f1f !important; }
+    td, th { border-color: #333 !important; }
+    tr:nth-child(even) td { background: #1b1b1b !important; }
+    a { color: #4db6c4 !important; }
+    hr { border-color: #333 !important; }
+    .lead { background: #16282b !important; border-color: #0d9488 !important; }
+  }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .25rem; }
+  h2 { font-size: 1.3rem; margin: 2.25rem 0 .6rem; }
+  .meta { color: #6b7280; font-size: .9rem; margin: 0 0 1.75rem; }
+  .lead {
+    background: #effaf8;
+    border: 1px solid #0d9488;
+    border-radius: 10px;
+    padding: 1rem 1.15rem;
+    margin: 1.5rem 0;
+  }
+  a { color: #0d7a87; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
+  th, td { border: 1px solid #ddd; padding: .55rem .7rem; text-align: left; vertical-align: top; }
+  th { background: #f5f7f7; }
+  tr:nth-child(even) td { background: #fafafa; }
+  hr { border: none; border-top: 1px solid #e5e7eb; margin: 2.25rem 0; }
+  ul { padding-left: 1.25rem; }
+  li { margin: .3rem 0; }
+  code { font-size: .9em; }
+  footer { margin-top: 3rem; color: #6b7280; font-size: .85rem; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy for Capture</h1>
+<p class="meta"><strong>Effective date:</strong> 28 June 2026 &nbsp;·&nbsp; <strong>Last updated:</strong> 28 June 2026</p>
+
+<p>This Privacy Policy explains how the <strong>Capture</strong> app (&ldquo;Capture&rdquo;, &ldquo;the app&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) handles your information. It is written to be accurate to how the app actually works:</p>
+
+<p class="lead"><strong>Capture is a privacy-first, on-device app. Your call records, contacts, and location data stay on your device. We do not operate a server that collects or stores them, we do not sell your data, and we do not track you across apps or for advertising.</strong></p>
+
+<p>Capture is provided by <strong>Anthony Pastor</strong> (&ldquo;the developer&rdquo;). For any privacy questions, contact us at <a href="mailto:a@fiendishly.com">a@fiendishly.com</a>.</p>
+
+<hr>
+
+<h2>1. Summary (the short version)</h2>
+<ul>
+  <li>Capture helps you log your phone calls and turn them into timesheets and reports (for example, for billing time spent on calls).</li>
+  <li>The call data, contacts, and location information Capture uses are <strong>stored only on your device, in an encrypted database.</strong></li>
+  <li>Capture <strong>does not</strong> send your personal data to the developer. We have <strong>no access</strong> to your call records, contacts, location, or report contents.</li>
+  <li>The <strong>only</strong> information that leaves your device is:
+    <ol>
+      <li>A <strong>report</strong> that you choose to generate and send, delivered through <strong>your own connected email account</strong> to the recipient(s) you specify; and</li>
+      <li>A <strong>contentless &ldquo;wake-up&rdquo; notification token</strong> used to reliably send that report on schedule (explained in Section 4).</li>
+    </ol>
+  </li>
+  <li>Capture contains <strong>no advertising, no analytics SDKs, no third-party trackers, and no cross-app tracking.</strong></li>
+</ul>
+
+<h2>2. Information Capture accesses on your device</h2>
+<p>Capture requests the following, and uses each only for the purpose described. All of it is processed and stored <strong>locally on your device</strong>.</p>
+<table>
+  <thead><tr><th>Data / permission</th><th>Why Capture uses it</th><th>Leaves your device?</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Call information</strong> (phone number, date, time, duration)</td><td>To create call logs, timesheets, and billing records. On Android this uses the call log / phone-state permission; on iOS it uses the system CallKit call observer.</td><td>No — only if you include it in a report you choose to send.</td></tr>
+    <tr><td><strong>Contacts</strong></td><td>To match calls to the people or clients you are speaking with, so your records are meaningful.</td><td>No.</td></tr>
+    <tr><td><strong>Location</strong> (while using the app)</td><td>Optional. To tag where a call took place against the &ldquo;Saved Places&rdquo; you define.</td><td>No.</td></tr>
+    <tr><td><strong>Face ID / biometrics</strong></td><td>Optional. To lock the app and protect your records. Biometric data never leaves the device and is handled entirely by the operating system.</td><td>No.</td></tr>
+  </tbody>
+</table>
+<p>You can decline or later revoke any of these permissions in your device&rsquo;s system settings. Some features will be limited without the related permission.</p>
+
+<h2>3. How your data is stored and protected</h2>
+<ul>
+  <li>Your records are stored in a <strong>local, encrypted database</strong> on your device.</li>
+  <li>If you connect an email account (see Section 5), the access tokens for that account are stored in the device&rsquo;s <strong>secure system keystore</strong> (Apple Keychain on iOS / the Android Keystore-backed encrypted storage on Android), not in plain text.</li>
+  <li>Capture uses only standard, exempt encryption (HTTPS/TLS for network connections, and the operating system&rsquo;s data-protection and keychain services).</li>
+</ul>
+
+<h2>4. Scheduled reports and push notifications</h2>
+<p>Capture can send a report (for example, a daily summary of your logged calls) on a schedule you set. To make sure this happens reliably even when the app is in the background, Capture uses a small <strong>&ldquo;wake-up&rdquo; push notification</strong>:</p>
+<ul>
+  <li>The developer operates a lightweight notification server solely to send your device a <strong>contentless signal</strong> at your chosen time. This signal tells your device &ldquo;it&rsquo;s time to build and send the report.&rdquo; The report itself is then generated <strong>on your device</strong>.</li>
+  <li>The wake-up signal is delivered through <strong>Apple Push Notification service (APNs)</strong> on iOS and <strong>Firebase Cloud Messaging (FCM)</strong> on Android.</li>
+  <li>To do this, the notification server stores a minimal record: a <strong>device push token</strong>, your <strong>scheduled send time and time zone</strong>, and whether the schedule is <strong>enabled</strong>. This record contains <strong>no call data, no contacts, no location, and no report content.</strong></li>
+  <li>The push notification carries no personal information.</li>
+</ul>
+<p>If you disable scheduled reports, this wake-up registration is no longer used.</p>
+
+<h2>5. Connecting an email account</h2>
+<p>To send reports, you can connect an email account. Capture supports connecting <strong>Google / Gmail</strong> and <strong>Microsoft (Microsoft 365 / Outlook / Exchange)</strong> accounts using their official <strong>OAuth</strong> sign-in.</p>
+<ul>
+  <li>This connection is used <strong>solely to send the reports you schedule or request</strong>, on your behalf, to the recipients you choose.</li>
+  <li>Connecting an account does <strong>not</strong> create an account with the developer; Capture has no user accounts or logins of its own.</li>
+  <li>The access tokens are stored securely on your device (see Section 3) and are used only to send your reports. You can disconnect the account at any time in the app, and you can revoke Capture&rsquo;s access from your Google or Microsoft account security settings.</li>
+  <li>When you send a report, its contents travel through <strong>your own email provider</strong> to the recipient(s) you specify. Your email provider&rsquo;s handling of that message is governed by <strong>their</strong> privacy policy.</li>
+</ul>
+
+<h2>6. Information we do NOT collect</h2>
+<ul>
+  <li>We do <strong>not</strong> collect, receive, or store your call records, contacts, location, or report contents on any developer server.</li>
+  <li>We do <strong>not</strong> use advertising or analytics SDKs.</li>
+  <li>We do <strong>not</strong> track you across other apps or websites, and we do <strong>not</strong> build advertising profiles.</li>
+  <li>We do <strong>not</strong> sell or rent your personal information to anyone.</li>
+</ul>
+
+<h2>7. Third-party services</h2>
+<p>Capture relies on the following third parties only for the limited purposes described above:</p>
+<ul>
+  <li><strong>Apple Push Notification service (APNs)</strong> and <strong>Google Firebase Cloud Messaging (FCM)</strong> — to deliver the contentless wake-up signal (Section 4).</li>
+  <li><strong>Your chosen email provider (Google or Microsoft)</strong> — to deliver reports you send (Section 5).</li>
+  <li>A <strong>notification server operated by the developer</strong>, hosted on a third-party cloud provider, storing only the minimal scheduling record in Section 4.</li>
+</ul>
+<p>Each third party processes only what is described here and is subject to its own privacy terms.</p>
+
+<h2>8. Data retention and deletion</h2>
+<ul>
+  <li>Because your records live on your device, you remain in control. You can delete individual records in the app, or remove <strong>all</strong> locally stored data by <strong>deleting the app</strong>.</li>
+  <li>You can disconnect a connected email account in the app at any time, and revoke access from your Google/Microsoft account settings.</li>
+  <li>The minimal scheduling record on the notification server (Section 4) is removed when you disable scheduled reports or uninstall the app. To request manual deletion of any wake-up registration associated with your device, contact us at the address in Section 11.</li>
+</ul>
+
+<h2>9. Children&rsquo;s privacy</h2>
+<p>Capture is a business/productivity app and is not directed to children under 13 (or the equivalent minimum age in your jurisdiction). We do not knowingly collect personal information from children.</p>
+
+<h2>10. Changes to this policy</h2>
+<p>We may update this Privacy Policy from time to time. When we do, we will revise the &ldquo;Last updated&rdquo; date above and, where appropriate, provide notice within the app. Continued use of Capture after an update constitutes acceptance of the revised policy.</p>
+
+<h2>11. Contact us</h2>
+<p>If you have any questions about this Privacy Policy or your data, contact:</p>
+<p><strong>Anthony Pastor</strong><br>
+Email: <a href="mailto:a@fiendishly.com">a@fiendishly.com</a></p>
+
+<footer>© 2026 Anthony Pastor · Capture</footer>
+
+</body>
+</html>
